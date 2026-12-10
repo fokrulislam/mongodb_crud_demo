@@ -1,0 +1,1860 @@
+{
+    "mcu_content": [
+        {
+            "title": "Iron Man",
+            "type": "movie",
+            "premiere_year": 2008,
+            "director": "Jon Favreau",
+            "short_plot": "Billionaire weapons manufacturer Tony Stark builds a powered armor suit after being captured by terrorists and uses it to protect the world.",
+            "duration_minutes": 126,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Robert Downey Jr.",
+                "Gwyneth Paltrow",
+                "Jeff Bridges",
+                "Terrence Howard"
+            ]
+        },
+        {
+            "title": "The Incredible Hulk",
+            "type": "movie",
+            "premiere_year": 2008,
+            "director": "Louis Leterrier",
+            "short_plot": "Scientist Bruce Banner is on the run from the military while searching for a cure to his gamma radiation condition that transforms him into a raging monster.",
+            "duration_minutes": 112,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Thriller"
+            ],
+            "actors": [
+                "Edward Norton",
+                "Liv Tyler",
+                "Tim Roth",
+                "William Hurt"
+            ]
+        },
+        {
+            "title": "Iron Man 2",
+            "type": "movie",
+            "premiere_year": 2010,
+            "director": "Jon Favreau",
+            "short_plot": "Tony Stark faces pressure to share his Iron Man technology while a vengeful Russian physicist builds his own arc-powered weapons to destroy him.",
+            "duration_minutes": 124,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Robert Downey Jr.",
+                "Gwyneth Paltrow",
+                "Don Cheadle",
+                "Scarlett Johansson",
+                "Mickey Rourke",
+                "Sam Rockwell"
+            ]
+        },
+        {
+            "title": "Thor",
+            "type": "movie",
+            "premiere_year": 2011,
+            "director": "Kenneth Branagh",
+            "short_plot": "The arrogant Asgardian prince Thor is banished to Earth, stripped of his powers, and must prove his worth to reclaim his hammer Mjolnir.",
+            "duration_minutes": 115,
+            "genre": [
+                "Action",
+                "Fantasy",
+                "Adventure"
+            ],
+            "actors": [
+                "Chris Hemsworth",
+                "Natalie Portman",
+                "Tom Hiddleston",
+                "Anthony Hopkins",
+                "Idris Elba"
+            ]
+        },
+        {
+            "title": "Captain America: The First Avenger",
+            "type": "movie",
+            "premiere_year": 2011,
+            "director": "Joe Johnston",
+            "short_plot": "Frail but determined Steve Rogers is transformed into a super-soldier and leads the fight against HYDRA and the villainous Red Skull during World War II.",
+            "duration_minutes": 124,
+            "genre": [
+                "Action",
+                "Adventure",
+                "War"
+            ],
+            "actors": [
+                "Chris Evans",
+                "Hayley Atwell",
+                "Hugo Weaving",
+                "Tommy Lee Jones",
+                "Sebastian Stan"
+            ]
+        },
+        {
+            "title": "The Avengers",
+            "type": "movie",
+            "premiere_year": 2012,
+            "director": "Joss Whedon",
+            "short_plot": "Nick Fury assembles Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye to stop Loki from enslaving Earth with the Tesseract.",
+            "duration_minutes": 143,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Robert Downey Jr.",
+                "Chris Evans",
+                "Chris Hemsworth",
+                "Mark Ruffalo",
+                "Scarlett Johansson",
+                "Jeremy Renner",
+                "Tom Hiddleston"
+            ]
+        },
+        {
+            "title": "Iron Man 3",
+            "type": "movie",
+            "premiere_year": 2013,
+            "director": "Shane Black",
+            "short_plot": "A shaken Tony Stark investigates a terrorist known as the Mandarin while contending with a dangerous experimental regeneration formula.",
+            "duration_minutes": 130,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Thriller"
+            ],
+            "actors": [
+                "Robert Downey Jr.",
+                "Gwyneth Paltrow",
+                "Ben Kingsley",
+                "Guy Pearce",
+                "Don Cheadle"
+            ]
+        },
+        {
+            "title": "Thor: The Dark World",
+            "type": "movie",
+            "premiere_year": 2013,
+            "director": "Alan Taylor",
+            "short_plot": "Thor must protect Jane Foster and the Nine Realms from Malekith, an ancient Dark Elf who seeks to plunge the universe into darkness using the Aether.",
+            "duration_minutes": 112,
+            "genre": [
+                "Action",
+                "Fantasy",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Chris Hemsworth",
+                "Natalie Portman",
+                "Tom Hiddleston",
+                "Christopher Eccleston",
+                "Anthony Hopkins"
+            ]
+        },
+        {
+            "title": "Captain America: The Winter Soldier",
+            "type": "movie",
+            "premiere_year": 2014,
+            "director": "Anthony Russo, Joe Russo",
+            "short_plot": "Steve Rogers uncovers a massive conspiracy within S.H.I.E.L.D. and faces a deadly assassin known as the Winter Soldier with a shocking connection to his past.",
+            "duration_minutes": 136,
+            "genre": [
+                "Action",
+                "Thriller",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Chris Evans",
+                "Scarlett Johansson",
+                "Sebastian Stan",
+                "Samuel L. Jackson",
+                "Robert Redford"
+            ]
+        },
+        {
+            "title": "Guardians of the Galaxy",
+            "type": "movie",
+            "premiere_year": 2014,
+            "director": "James Gunn",
+            "short_plot": "A ragtag group of cosmic misfits — a human outlaw, an assassin, a warrior, a tree creature, and a raccoon — must unite to stop a fanatical villain from destroying the galaxy.",
+            "duration_minutes": 121,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Comedy"
+            ],
+            "actors": [
+                "Chris Pratt",
+                "Zoe Saldana",
+                "Dave Bautista",
+                "Vin Diesel",
+                "Bradley Cooper",
+                "Lee Pace"
+            ]
+        },
+        {
+            "title": "Avengers: Age of Ultron",
+            "type": "movie",
+            "premiere_year": 2015,
+            "director": "Joss Whedon",
+            "short_plot": "Tony Stark's artificial intelligence experiment goes catastrophically wrong, creating Ultron, a robot who believes he must destroy humanity to save the planet.",
+            "duration_minutes": 141,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Robert Downey Jr.",
+                "Chris Evans",
+                "Chris Hemsworth",
+                "Mark Ruffalo",
+                "Scarlett Johansson",
+                "James Spader"
+            ]
+        },
+        {
+            "title": "Ant-Man",
+            "type": "movie",
+            "premiere_year": 2015,
+            "director": "Peyton Reed",
+            "short_plot": "Master thief Scott Lang must embrace his destiny as Ant-Man, using a suit that allows him to shrink in scale but increase in strength, to protect a world-altering technology.",
+            "duration_minutes": 117,
+            "genre": [
+                "Action",
+                "Comedy",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Paul Rudd",
+                "Michael Douglas",
+                "Evangeline Lilly",
+                "Corey Stoll",
+                "Bobby Cannavale"
+            ]
+        },
+        {
+            "title": "Captain America: Civil War",
+            "type": "movie",
+            "premiere_year": 2016,
+            "director": "Anthony Russo, Joe Russo",
+            "short_plot": "Political pressure splits the Avengers into opposing factions when the government demands superhero oversight, forcing Steve Rogers and Tony Stark into direct conflict.",
+            "duration_minutes": 147,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Thriller"
+            ],
+            "actors": [
+                "Chris Evans",
+                "Robert Downey Jr.",
+                "Scarlett Johansson",
+                "Sebastian Stan",
+                "Chadwick Boseman",
+                "Tom Holland"
+            ]
+        },
+        {
+            "title": "Doctor Strange",
+            "type": "movie",
+            "premiere_year": 2016,
+            "director": "Scott Derrickson",
+            "short_plot": "Brilliant but arrogant surgeon Stephen Strange discovers the hidden world of magic and alternate dimensions after a career-ending accident, becoming Earth's most powerful sorcerer.",
+            "duration_minutes": 115,
+            "genre": [
+                "Action",
+                "Fantasy",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Benedict Cumberbatch",
+                "Chiwetel Ejiofor",
+                "Rachel McAdams",
+                "Tilda Swinton",
+                "Mads Mikkelsen"
+            ]
+        },
+        {
+            "title": "Guardians of the Galaxy Vol. 2",
+            "type": "movie",
+            "premiere_year": 2017,
+            "director": "James Gunn",
+            "short_plot": "Peter Quill and the Guardians unravel the mystery of his parentage as they face Ego, a living planet and powerful Celestial claiming to be Peter's father.",
+            "duration_minutes": 136,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Comedy"
+            ],
+            "actors": [
+                "Chris Pratt",
+                "Zoe Saldana",
+                "Dave Bautista",
+                "Vin Diesel",
+                "Bradley Cooper",
+                "Kurt Russell"
+            ]
+        },
+        {
+            "title": "Spider-Man: Homecoming",
+            "type": "movie",
+            "premiere_year": 2017,
+            "director": "Jon Watts",
+            "short_plot": "Eager to prove himself to the Avengers, teenage Peter Parker balances high school life while facing the arms-dealing Vulture, who sells alien-tech weapons on the black market.",
+            "duration_minutes": 133,
+            "genre": [
+                "Action",
+                "Adventure",
+                "Comedy"
+            ],
+            "actors": [
+                "Tom Holland",
+                "Michael Keaton",
+                "Robert Downey Jr.",
+                "Marisa Tomei",
+                "Zendaya"
+            ]
+        },
+        {
+            "title": "Thor: Ragnarok",
+            "type": "movie",
+            "premiere_year": 2017,
+            "director": "Taika Waititi",
+            "short_plot": "Thor is imprisoned on a distant planet and must win a gladiatorial contest against the Hulk to escape and save Asgard from his ruthless sister, the goddess of death Hela.",
+            "duration_minutes": 130,
+            "genre": [
+                "Action",
+                "Comedy",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Chris Hemsworth",
+                "Tom Hiddleston",
+                "Cate Blanchett",
+                "Mark Ruffalo",
+                "Jeff Goldblum",
+                "Tessa Thompson"
+            ]
+        },
+        {
+            "title": "Black Panther",
+            "type": "movie",
+            "premiere_year": 2018,
+            "director": "Ryan Coogler",
+            "short_plot": "Following his father's death, T'Challa returns to Wakanda to claim the throne but faces a formidable challenger who seeks to weaponize Wakanda's advanced technology.",
+            "duration_minutes": 134,
+            "genre": [
+                "Action",
+                "Adventure",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Chadwick Boseman",
+                "Michael B. Jordan",
+                "Lupita Nyong'o",
+                "Danai Gurira",
+                "Angela Bassett",
+                "Andy Serkis"
+            ]
+        },
+        {
+            "title": "Avengers: Infinity War",
+            "type": "movie",
+            "premiere_year": 2018,
+            "director": "Anthony Russo, Joe Russo",
+            "short_plot": "The Avengers and their allies must stop the powerful Thanos, who plans to collect all six Infinity Stones to wipe out half of all life in the universe.",
+            "duration_minutes": 149,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Robert Downey Jr.",
+                "Chris Evans",
+                "Chris Hemsworth",
+                "Mark Ruffalo",
+                "Josh Brolin",
+                "Benedict Cumberbatch"
+            ]
+        },
+        {
+            "title": "Ant-Man and the Wasp",
+            "type": "movie",
+            "premiere_year": 2018,
+            "director": "Peyton Reed",
+            "short_plot": "Scott Lang teams up with Hope van Dyne as the Wasp to retrieve Hope's mother from the quantum realm while evading a mysterious villain who can phase through matter.",
+            "duration_minutes": 118,
+            "genre": [
+                "Action",
+                "Comedy",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Paul Rudd",
+                "Evangeline Lilly",
+                "Michael Douglas",
+                "Hannah John-Kamen",
+                "Michelle Pfeiffer"
+            ]
+        },
+        {
+            "title": "Captain Marvel",
+            "type": "movie",
+            "premiere_year": 2019,
+            "director": "Anna Boden, Ryan Fleck",
+            "short_plot": "Set in the 1990s, former Air Force pilot Carol Danvers discovers she is one of the most powerful heroes in the universe while uncovering secrets about her mysterious past.",
+            "duration_minutes": 124,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Brie Larson",
+                "Samuel L. Jackson",
+                "Ben Mendelsohn",
+                "Jude Law",
+                "Annette Bening",
+                "Lashana Lynch"
+            ]
+        },
+        {
+            "title": "Avengers: Endgame",
+            "type": "movie",
+            "premiere_year": 2019,
+            "director": "Anthony Russo, Joe Russo",
+            "short_plot": "The surviving Avengers devise a time-travel plan to undo Thanos's devastating snap and restore the trillions of lives wiped from existence across the universe.",
+            "duration_minutes": 181,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Drama"
+            ],
+            "actors": [
+                "Robert Downey Jr.",
+                "Chris Evans",
+                "Chris Hemsworth",
+                "Mark Ruffalo",
+                "Scarlett Johansson",
+                "Jeremy Renner",
+                "Josh Brolin"
+            ]
+        },
+        {
+            "title": "Spider-Man: Far From Home",
+            "type": "movie",
+            "premiere_year": 2019,
+            "director": "Jon Watts",
+            "short_plot": "On a European school trip, Peter Parker is recruited by Nick Fury to investigate elemental attacks, working alongside the mysterious Mysterio who claims to be from another dimension.",
+            "duration_minutes": 129,
+            "genre": [
+                "Action",
+                "Adventure",
+                "Comedy"
+            ],
+            "actors": [
+                "Tom Holland",
+                "Jake Gyllenhaal",
+                "Samuel L. Jackson",
+                "Zendaya",
+                "Cobie Smulders"
+            ]
+        },
+        {
+            "title": "Black Widow",
+            "type": "movie",
+            "premiere_year": 2021,
+            "director": "Cate Shortland",
+            "short_plot": "Natasha Romanoff must confront her past as a Black Widow spy and dismantle the Red Room program responsible for creating lethal assassins like herself.",
+            "duration_minutes": 133,
+            "genre": [
+                "Action",
+                "Thriller",
+                "Spy"
+            ],
+            "actors": [
+                "Scarlett Johansson",
+                "Florence Pugh",
+                "David Harbour",
+                "Rachel Weisz",
+                "O-T Fagbenle"
+            ]
+        },
+        {
+            "title": "Shang-Chi and the Legend of the Ten Rings",
+            "type": "movie",
+            "premiere_year": 2021,
+            "director": "Destin Daniel Cretton",
+            "short_plot": "Shang-Chi is drawn into a world of dark secrets when his father Xu Wenwu, the immortal leader of the Ten Rings, summons him to join his organization.",
+            "duration_minutes": 132,
+            "genre": [
+                "Action",
+                "Fantasy",
+                "Adventure"
+            ],
+            "actors": [
+                "Simu Liu",
+                "Tony Leung",
+                "Awkwafina",
+                "Meng'er Zhang",
+                "Ben Kingsley",
+                "Fala Chen"
+            ]
+        },
+        {
+            "title": "Eternals",
+            "type": "movie",
+            "premiere_year": 2021,
+            "director": "Chloé Zhao",
+            "short_plot": "A group of ancient immortal beings who secretly lived on Earth for thousands of years reunite to protect humanity from their evolutionary counterparts, the Deviants.",
+            "duration_minutes": 156,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Drama"
+            ],
+            "actors": [
+                "Gemma Chan",
+                "Richard Madden",
+                "Angelina Jolie",
+                "Salma Hayek",
+                "Kit Harington",
+                "Kumail Nanjiani"
+            ]
+        },
+        {
+            "title": "Spider-Man: No Way Home",
+            "type": "movie",
+            "premiere_year": 2021,
+            "director": "Jon Watts",
+            "short_plot": "After his identity is revealed, Peter Parker asks Doctor Strange to make the world forget he is Spider-Man, but a botched spell tears open the multiverse.",
+            "duration_minutes": 148,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Tom Holland",
+                "Zendaya",
+                "Benedict Cumberbatch",
+                "Alfred Molina",
+                "Jamie Foxx",
+                "Willem Dafoe"
+            ]
+        },
+        {
+            "title": "Doctor Strange in the Multiverse of Madness",
+            "type": "movie",
+            "premiere_year": 2022,
+            "director": "Sam Raimi",
+            "short_plot": "Doctor Strange travels through the multiverse with a teenager who can dream-walk between realities, while being hunted by a corrupted Scarlet Witch.",
+            "duration_minutes": 126,
+            "genre": [
+                "Action",
+                "Horror",
+                "Fantasy"
+            ],
+            "actors": [
+                "Benedict Cumberbatch",
+                "Elizabeth Olsen",
+                "Xochitl Gomez",
+                "Benedict Wong",
+                "Rachel McAdams",
+                "Chiwetel Ejiofor"
+            ]
+        },
+        {
+            "title": "Thor: Love and Thunder",
+            "type": "movie",
+            "premiere_year": 2022,
+            "director": "Taika Waititi",
+            "short_plot": "Thor embarks on a quest for inner peace but must return to action when Gorr the God Butcher, a villain bent on eliminating all gods, threatens the universe.",
+            "duration_minutes": 119,
+            "genre": [
+                "Action",
+                "Comedy",
+                "Fantasy"
+            ],
+            "actors": [
+                "Chris Hemsworth",
+                "Natalie Portman",
+                "Christian Bale",
+                "Tessa Thompson",
+                "Russell Crowe"
+            ]
+        },
+        {
+            "title": "Black Panther: Wakanda Forever",
+            "type": "movie",
+            "premiere_year": 2022,
+            "director": "Ryan Coogler",
+            "short_plot": "Queen Ramonda and the people of Wakanda struggle to protect their nation following King T'Challa's death, while facing a new threat from the underwater kingdom of Talokan.",
+            "duration_minutes": 161,
+            "genre": [
+                "Action",
+                "Drama",
+                "Adventure"
+            ],
+            "actors": [
+                "Letitia Wright",
+                "Lupita Nyong'o",
+                "Danai Gurira",
+                "Angela Bassett",
+                "Tenoch Huerta",
+                "Winston Duke"
+            ]
+        },
+        {
+            "title": "Ant-Man and the Wasp: Quantumania",
+            "type": "movie",
+            "premiere_year": 2023,
+            "director": "Peyton Reed",
+            "short_plot": "Scott Lang and his family are pulled into the Quantum Realm, where they encounter the powerful time-traveling conqueror Kang and strange new lifeforms.",
+            "duration_minutes": 124,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Paul Rudd",
+                "Evangeline Lilly",
+                "Michael Douglas",
+                "Jonathan Majors",
+                "Kathryn Newton",
+                "Michelle Pfeiffer"
+            ]
+        },
+        {
+            "title": "Guardians of the Galaxy Vol. 3",
+            "type": "movie",
+            "premiere_year": 2023,
+            "director": "James Gunn",
+            "short_plot": "The Guardians embark on a dangerous mission to protect Rocket's life that forces them to uncover his dark past and confront the High Evolutionary, the man who made him.",
+            "duration_minutes": 150,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Comedy"
+            ],
+            "actors": [
+                "Chris Pratt",
+                "Zoe Saldana",
+                "Dave Bautista",
+                "Bradley Cooper",
+                "Vin Diesel",
+                "Will Poulter",
+                "Pom Klementieff"
+            ]
+        },
+        {
+            "title": "The Marvels",
+            "type": "movie",
+            "premiere_year": 2023,
+            "director": "Nia DaCosta",
+            "short_plot": "Carol Danvers, Monica Rambeau, and Kamala Khan find themselves swapping places whenever they use their powers, forcing the three heroes to team up against a Kree revolutionary.",
+            "duration_minutes": 105,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Brie Larson",
+                "Teyonah Parris",
+                "Iman Vellani",
+                "Zawe Ashton",
+                "Samuel L. Jackson"
+            ]
+        },
+        {
+            "title": "Deadpool & Wolverine",
+            "type": "movie",
+            "premiere_year": 2024,
+            "director": "Shawn Levy",
+            "short_plot": "Wade Wilson is recruited by the Time Variance Authority and must team up with a reluctant and gruff Wolverine to save the Marvel universe from collapsing.",
+            "duration_minutes": 128,
+            "genre": [
+                "Action",
+                "Comedy",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Ryan Reynolds",
+                "Hugh Jackman",
+                "Emma Corrin",
+                "Matthew Macfadyen",
+                "Jennifer Garner",
+                "Wesley Snipes"
+            ]
+        },
+        {
+            "title": "Captain America: Brave New World",
+            "type": "movie",
+            "premiere_year": 2025,
+            "director": "Julius Onah",
+            "short_plot": "Sam Wilson, the new Captain America, finds himself in the middle of an international conspiracy after a meeting with the newly elected President Thaddeus Ross.",
+            "duration_minutes": 118,
+            "genre": [
+                "Action",
+                "Thriller",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Anthony Mackie",
+                "Harrison Ford",
+                "Danny Ramirez",
+                "Shira Haas",
+                "Carl Lumbly"
+            ]
+        },
+        {
+            "title": "Thunderbolts*",
+            "type": "movie",
+            "premiere_year": 2025,
+            "director": "Jake Schreier",
+            "short_plot": "A group of morally compromised antiheroes with nothing to lose is sent on a dangerous mission that forces them to confront their darkest selves and find unexpected redemption.",
+            "duration_minutes": 127,
+            "genre": [
+                "Action",
+                "Thriller",
+                "Drama"
+            ],
+            "actors": [
+                "Florence Pugh",
+                "Sebastian Stan",
+                "David Harbour",
+                "Hannah John-Kamen",
+                "Wyatt Russell",
+                "Julia Louis-Dreyfus"
+            ]
+        },
+        {
+            "title": "The Fantastic Four: First Steps",
+            "type": "movie",
+            "premiere_year": 2025,
+            "director": "Matt Shakman",
+            "short_plot": "Marvel's First Family — Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm — must defend Earth from the world-devouring Galactus and his enigmatic herald, the Silver Surfer, in a retro-futuristic 1960s-inspired world.",
+            "duration_minutes": 115,
+            "genre": [
+                "Action",
+                "Adventure",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Pedro Pascal",
+                "Vanessa Kirby",
+                "Joseph Quinn",
+                "Ebon Moss-Bachrach",
+                "Julia Garner",
+                "Paul Walter Hauser"
+            ]
+        },
+        {
+            "title": "Spider-Man: Brand New Day",
+            "type": "movie",
+            "premiere_year": 2026,
+            "director": "Destin Daniel Cretton",
+            "short_plot": "Four years after the world forgot Peter Parker, a lonely Spider-Man protecting New York must confront a devastating personal transformation when a powerful invisible threat targets everyone he quietly loves from afar.",
+            "duration_minutes": 145,
+            "genre": [
+                "Action",
+                "Adventure",
+                "Sci-Fi"
+            ],
+            "actors": [
+                "Tom Holland",
+                "Zendaya",
+                "Sadie Sink",
+                "Jacob Batalon",
+                "Jon Bernthal",
+                "Florence Pugh",
+                "Mark Ruffalo",
+                "Marisa Tomei"
+            ]
+        },
+        {
+            "title": "Avengers: Doomsday",
+            "type": "movie",
+            "premiere_year": 2026,
+            "director": "Anthony Russo, Joe Russo",
+            "short_plot": "Heroes from three universes — the Avengers, the Fantastic Four, and the X-Men — are forced to set aside their differences to confront Victor von Doom, whose mastery of time and reality threatens the collapse of the entire multiverse.",
+            "duration_minutes": 150,
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Robert Downey Jr.",
+                "Chris Evans",
+                "Chris Hemsworth",
+                "Pedro Pascal",
+                "Vanessa Kirby",
+                "Patrick Stewart",
+                "Anthony Mackie",
+                "Tom Hiddleston"
+            ]
+        },
+        {
+            "title": "WandaVision",
+            "type": "series",
+            "premiere_year": 2021,
+            "end_year": 2021,
+            "director": "Matt Shakman",
+            "short_plot": "Wanda Maximoff and Vision live idyllic suburban lives in a reality that shifts through decades of TV sitcom styles, masking a dark truth about grief and reality-warping power.",
+            "genre": [
+                "Sci-Fi",
+                "Drama",
+                "Comedy"
+            ],
+            "actors": [
+                "Elizabeth Olsen",
+                "Paul Bettany",
+                "Kathryn Hahn",
+                "Teyonah Parris",
+                "Randall Park",
+                "Kat Dennings"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2021,
+                    "episode_count": 9,
+                    "avg_episode_duration_minutes": 30
+                }
+            ]
+        },
+        {
+            "title": "The Falcon and the Winter Soldier",
+            "type": "series",
+            "premiere_year": 2021,
+            "end_year": 2021,
+            "director": "Kari Skogland",
+            "short_plot": "Sam Wilson and Bucky Barnes team up on a global mission to defeat the Flag Smashers while Sam grapples with the legacy of becoming the new Captain America.",
+            "genre": [
+                "Action",
+                "Thriller",
+                "Drama"
+            ],
+            "actors": [
+                "Anthony Mackie",
+                "Sebastian Stan",
+                "Daniel Brühl",
+                "Wyatt Russell",
+                "Emily VanCamp"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2021,
+                    "episode_count": 6,
+                    "avg_episode_duration_minutes": 50
+                }
+            ]
+        },
+        {
+            "title": "Loki",
+            "type": "series",
+            "premiere_year": 2021,
+            "end_year": 2023,
+            "director": "Kate Herron, Dan DeLeeuw",
+            "short_plot": "The God of Mischief is captured by the Time Variance Authority and must work with its agents to fix timeline variants, uncovering a conspiracy that threatens the entire multiverse.",
+            "genre": [
+                "Sci-Fi",
+                "Adventure",
+                "Fantasy"
+            ],
+            "actors": [
+                "Tom Hiddleston",
+                "Sophia Di Martino",
+                "Owen Wilson",
+                "Ke Huy Quan",
+                "Gugu Mbatha-Raw"
+            ],
+            "season_count": 2,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2021,
+                    "episode_count": 6,
+                    "avg_episode_duration_minutes": 50
+                },
+                {
+                    "season_number": 2,
+                    "year": 2023,
+                    "episode_count": 6,
+                    "avg_episode_duration_minutes": 50
+                }
+            ]
+        },
+        {
+            "title": "What If...?",
+            "type": "series",
+            "premiere_year": 2021,
+            "end_year": 2024,
+            "director": "Bryan Andrews",
+            "short_plot": "An animated anthology series in which the Watcher narrates alternate universe stories exploring pivotal MCU moments that unfolded in entirely different ways.",
+            "genre": [
+                "Animation",
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "actors": [
+                "Jeffrey Wright",
+                "Hayley Atwell",
+                "Josh Keaton",
+                "Lake Bell",
+                "Michael B. Jordan"
+            ],
+            "season_count": 3,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2021,
+                    "episode_count": 9,
+                    "avg_episode_duration_minutes": 32
+                },
+                {
+                    "season_number": 2,
+                    "year": 2023,
+                    "episode_count": 9,
+                    "avg_episode_duration_minutes": 32
+                },
+                {
+                    "season_number": 3,
+                    "year": 2024,
+                    "episode_count": 10,
+                    "avg_episode_duration_minutes": 32
+                }
+            ]
+        },
+        {
+            "title": "Hawkeye",
+            "type": "series",
+            "premiere_year": 2021,
+            "end_year": 2021,
+            "director": "Rhys Thomas",
+            "short_plot": "Clint Barton teams up with young archer Kate Bishop to untangle a criminal conspiracy and face enemies from his past before he can get home for Christmas.",
+            "genre": [
+                "Action",
+                "Comedy",
+                "Thriller"
+            ],
+            "actors": [
+                "Jeremy Renner",
+                "Hailee Steinfeld",
+                "Florence Pugh",
+                "Vera Farmiga",
+                "Tony Dalton",
+                "Alaqua Cox"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2021,
+                    "episode_count": 6,
+                    "avg_episode_duration_minutes": 52
+                }
+            ]
+        },
+        {
+            "title": "Moon Knight",
+            "type": "series",
+            "premiere_year": 2022,
+            "end_year": 2022,
+            "director": "Mohamed Diab",
+            "short_plot": "A mild-mannered man with dissociative identity disorder discovers he is the avatar of an Egyptian moon god, struggling to control the violent mercenary persona that shares his body.",
+            "genre": [
+                "Action",
+                "Mystery",
+                "Fantasy"
+            ],
+            "actors": [
+                "Oscar Isaac",
+                "Ethan Hawke",
+                "May Calamawy",
+                "F. Murray Abraham"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2022,
+                    "episode_count": 6,
+                    "avg_episode_duration_minutes": 50
+                }
+            ]
+        },
+        {
+            "title": "Ms. Marvel",
+            "type": "series",
+            "premiere_year": 2022,
+            "end_year": 2022,
+            "director": "Adil El Arbi, Bilall Fallah",
+            "short_plot": "Pakistani-American teenager Kamala Khan discovers she has the power to manipulate cosmic energy and sets out to become a superhero in her own right.",
+            "genre": [
+                "Action",
+                "Adventure",
+                "Comedy"
+            ],
+            "actors": [
+                "Iman Vellani",
+                "Matt Lintz",
+                "Yasmeen Fletcher",
+                "Zenobia Shroff",
+                "Mohan Kapur"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2022,
+                    "episode_count": 6,
+                    "avg_episode_duration_minutes": 45
+                }
+            ]
+        },
+        {
+            "title": "She-Hulk: Attorney at Law",
+            "type": "series",
+            "premiere_year": 2022,
+            "end_year": 2022,
+            "director": "Kat Coiro",
+            "short_plot": "Jennifer Walters, a lawyer and cousin of Bruce Banner, gains Hulk-like powers and must balance her new superhero identity with her legal career and personal life.",
+            "genre": [
+                "Comedy",
+                "Action",
+                "Legal Drama"
+            ],
+            "actors": [
+                "Tatiana Maslany",
+                "Jameela Jamil",
+                "Ginger Gonzaga",
+                "Mark Ruffalo",
+                "Tim Roth",
+                "Benedict Wong"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2022,
+                    "episode_count": 9,
+                    "avg_episode_duration_minutes": 32
+                }
+            ]
+        },
+        {
+            "title": "I Am Groot",
+            "type": "series",
+            "premiere_year": 2022,
+            "end_year": 2023,
+            "director": "Kirsten Lepore",
+            "short_plot": "An animated anthology of short comedic stories following Baby Groot's curious and often chaotic adventures across the galaxy.",
+            "genre": [
+                "Animation",
+                "Comedy",
+                "Adventure"
+            ],
+            "actors": [
+                "Vin Diesel"
+            ],
+            "season_count": 2,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2022,
+                    "episode_count": 5,
+                    "avg_episode_duration_minutes": 5
+                },
+                {
+                    "season_number": 2,
+                    "year": 2023,
+                    "episode_count": 5,
+                    "avg_episode_duration_minutes": 5
+                }
+            ]
+        },
+        {
+            "title": "Secret Invasion",
+            "type": "series",
+            "premiere_year": 2023,
+            "end_year": 2023,
+            "director": "Ali Selim",
+            "short_plot": "Nick Fury returns to Earth to face a secret faction of shape-shifting Skrulls who have been infiltrating the highest levels of government and society for years.",
+            "genre": [
+                "Thriller",
+                "Sci-Fi",
+                "Spy"
+            ],
+            "actors": [
+                "Samuel L. Jackson",
+                "Ben Mendelsohn",
+                "Cobie Smulders",
+                "Emilia Clarke",
+                "Don Cheadle",
+                "Olivia Colman"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2023,
+                    "episode_count": 6,
+                    "avg_episode_duration_minutes": 45
+                }
+            ]
+        },
+        {
+            "title": "Echo",
+            "type": "series",
+            "premiere_year": 2024,
+            "end_year": 2024,
+            "director": "Sydney Freeland",
+            "short_plot": "Maya Lopez returns to her Oklahoma hometown after falling out with Kingpin, forcing her to reconcile with her Choctaw Nation roots and face her violent past.",
+            "genre": [
+                "Action",
+                "Drama",
+                "Crime"
+            ],
+            "actors": [
+                "Alaqua Cox",
+                "Charlie Cox",
+                "Vincent D'Onofrio",
+                "Zahn McClarnon",
+                "Graham Greene",
+                "Chaske Spencer"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2024,
+                    "episode_count": 5,
+                    "avg_episode_duration_minutes": 48
+                }
+            ]
+        },
+        {
+            "title": "Agatha All Along",
+            "type": "series",
+            "premiere_year": 2024,
+            "end_year": 2024,
+            "director": "Jac Schaeffer",
+            "short_plot": "Stripped of her powers, witch Agatha Harkness assembles a coven to journey down the Witches' Road, a mythical path that promises to restore what each witch has lost.",
+            "genre": [
+                "Fantasy",
+                "Horror",
+                "Drama"
+            ],
+            "actors": [
+                "Kathryn Hahn",
+                "Joe Locke",
+                "Patti LuPone",
+                "Ali Ahn",
+                "Aubrey Plaza",
+                "Debra Jo Rupp"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2024,
+                    "episode_count": 9,
+                    "avg_episode_duration_minutes": 42
+                }
+            ]
+        },
+        {
+            "title": "Your Friendly Neighborhood Spider-Man",
+            "type": "series",
+            "premiere_year": 2025,
+            "director": "Jeff Trammell",
+            "short_plot": "An animated series following a young Peter Parker beginning his Spider-Man journey in a New York that differs from other MCU timelines, with Norman Osborn as a mentor figure.",
+            "genre": [
+                "Animation",
+                "Action",
+                "Adventure"
+            ],
+            "actors": [
+                "Hudson Thames",
+                "Colman Domingo",
+                "Eugene Byrd",
+                "Grace Song",
+                "Max Mittelman"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2025,
+                    "episode_count": 10,
+                    "avg_episode_duration_minutes": 25
+                }
+            ]
+        },
+        {
+            "title": "Daredevil: Born Again",
+            "type": "series",
+            "premiere_year": 2025,
+            "director": "Justin Benson, Aaron Moorhead",
+            "short_plot": "Matt Murdock attempts to rebuild his life as a lawyer while Wilson Fisk runs for mayor of New York, forcing the two to once again come into violent conflict.",
+            "genre": [
+                "Action",
+                "Crime",
+                "Drama"
+            ],
+            "actors": [
+                "Charlie Cox",
+                "Vincent D'Onofrio",
+                "Margarita Levieva",
+                "Michael Gandolfini",
+                "Nikki M. James"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2025,
+                    "episode_count": 9,
+                    "avg_episode_duration_minutes": 52
+                }
+            ]
+        },
+        {
+            "title": "Ironheart",
+            "type": "series",
+            "premiere_year": 2025,
+            "director": "Chinaka Hodge",
+            "short_plot": "MIT prodigy Riri Williams builds a next-generation Iron Man suit and finds herself entangled with the Hood, a street-level criminal who has acquired a powerful mystical relic.",
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Drama"
+            ],
+            "actors": [
+                "Dominique Thorne",
+                "Anthony Ramos",
+                "Lyric Ross",
+                "Matthew Elam"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2025,
+                    "episode_count": 6,
+                    "avg_episode_duration_minutes": 45
+                }
+            ]
+        },
+        {
+            "title": "Werewolf by Night",
+            "type": "special",
+            "premiere_year": 2022,
+            "director": "Michael Giacchino",
+            "short_plot": "A group of monster hunters gather at Bloodstone Manor after the death of its matriarch, competing for a powerful relic, while one hunter hides a monstrous secret.",
+            "duration_minutes": 52,
+            "genre": [
+                "Horror",
+                "Action",
+                "Fantasy"
+            ],
+            "actors": [
+                "Gael García Bernal",
+                "Laura Donnelly",
+                "Harriet Sansom Harris",
+                "Al Hamacher"
+            ]
+        },
+        {
+            "title": "The Guardians of the Galaxy Holiday Special",
+            "type": "special",
+            "premiere_year": 2022,
+            "director": "James Gunn",
+            "short_plot": "Mantis and Drax travel to Earth on a mission to kidnap Kevin Bacon as the perfect Christmas present for a homesick Peter Quill.",
+            "duration_minutes": 44,
+            "genre": [
+                "Comedy",
+                "Sci-Fi",
+                "Holiday"
+            ],
+            "actors": [
+                "Chris Pratt",
+                "Dave Bautista",
+                "Pom Klementieff",
+                "Kevin Bacon",
+                "Sean Gunn"
+            ]
+        },
+        {
+            "title": "Agents of S.H.I.E.L.D.",
+            "type": "series",
+            "premiere_year": 2013,
+            "end_year": 2020,
+            "director": "Jed Whedon, Maurissa Tancharoen",
+            "short_plot": "Agent Phil Coulson leads a small team of S.H.I.E.L.D. specialists investigating extraordinary phenomena, uncovering conspiracies both within the organization and across the cosmos.",
+            "genre": [
+                "Action",
+                "Sci-Fi",
+                "Thriller"
+            ],
+            "actors": [
+                "Clark Gregg",
+                "Ming-Na Wen",
+                "Chloe Bennet",
+                "Elizabeth Henstridge",
+                "Iain De Caestecker",
+                "Brett Dalton"
+            ],
+            "season_count": 7,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2013,
+                    "episode_count": 22,
+                    "avg_episode_duration_minutes": 42
+                },
+                {
+                    "season_number": 2,
+                    "year": 2014,
+                    "episode_count": 22,
+                    "avg_episode_duration_minutes": 42
+                },
+                {
+                    "season_number": 3,
+                    "year": 2015,
+                    "episode_count": 22,
+                    "avg_episode_duration_minutes": 42
+                },
+                {
+                    "season_number": 4,
+                    "year": 2016,
+                    "episode_count": 22,
+                    "avg_episode_duration_minutes": 42
+                },
+                {
+                    "season_number": 5,
+                    "year": 2017,
+                    "episode_count": 22,
+                    "avg_episode_duration_minutes": 42
+                },
+                {
+                    "season_number": 6,
+                    "year": 2019,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 42
+                },
+                {
+                    "season_number": 7,
+                    "year": 2020,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 42
+                }
+            ]
+        },
+        {
+            "title": "Agent Carter",
+            "type": "series",
+            "premiere_year": 2015,
+            "end_year": 2016,
+            "director": "Tara Butters, Michele Fazekas",
+            "short_plot": "Set after World War II, Peggy Carter works for the SSR by day and secretly assists Howard Stark in clearing his name, confronting villains and institutional sexism alike.",
+            "genre": [
+                "Action",
+                "Spy",
+                "Period Drama"
+            ],
+            "actors": [
+                "Hayley Atwell",
+                "James D'Arcy",
+                "Chad Michael Murray",
+                "Enver Gjokaj",
+                "Dominic Cooper"
+            ],
+            "season_count": 2,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2015,
+                    "episode_count": 8,
+                    "avg_episode_duration_minutes": 42
+                },
+                {
+                    "season_number": 2,
+                    "year": 2016,
+                    "episode_count": 10,
+                    "avg_episode_duration_minutes": 42
+                }
+            ]
+        },
+        {
+            "title": "Inhumans",
+            "type": "series",
+            "premiere_year": 2017,
+            "end_year": 2017,
+            "director": "Scott Buck",
+            "short_plot": "The Inhuman royal family of Attilan is scattered across Earth after a military coup and must find a way to reunite and reclaim their home on the Moon.",
+            "genre": [
+                "Sci-Fi",
+                "Action",
+                "Fantasy"
+            ],
+            "actors": [
+                "Anson Mount",
+                "Serinda Swan",
+                "Ken Leung",
+                "Isabelle Cornish",
+                "Iwan Rheon"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2017,
+                    "episode_count": 8,
+                    "avg_episode_duration_minutes": 45
+                }
+            ]
+        },
+        {
+            "title": "Daredevil",
+            "type": "series",
+            "premiere_year": 2015,
+            "end_year": 2018,
+            "director": "Drew Goddard",
+            "short_plot": "Blind lawyer Matt Murdock fights crime in Hell's Kitchen by day and as the masked vigilante Daredevil by night, taking on a criminal empire led by the ruthless Wilson Fisk.",
+            "genre": [
+                "Action",
+                "Crime",
+                "Drama"
+            ],
+            "actors": [
+                "Charlie Cox",
+                "Vincent D'Onofrio",
+                "Deborah Ann Woll",
+                "Elden Henson",
+                "Rosario Dawson"
+            ],
+            "season_count": 3,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2015,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 54
+                },
+                {
+                    "season_number": 2,
+                    "year": 2016,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 54
+                },
+                {
+                    "season_number": 3,
+                    "year": 2018,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 54
+                }
+            ]
+        },
+        {
+            "title": "Jessica Jones",
+            "type": "series",
+            "premiere_year": 2015,
+            "end_year": 2019,
+            "director": "Melissa Rosenberg",
+            "short_plot": "Former superhero Jessica Jones works as a private investigator in New York while haunted by her traumatic past under the control of the manipulative Kilgrave.",
+            "genre": [
+                "Crime",
+                "Drama",
+                "Thriller"
+            ],
+            "actors": [
+                "Krysten Ritter",
+                "Mike Colter",
+                "Rachael Taylor",
+                "David Tennant",
+                "Carrie-Anne Moss"
+            ],
+            "season_count": 3,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2015,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 52
+                },
+                {
+                    "season_number": 2,
+                    "year": 2018,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 52
+                },
+                {
+                    "season_number": 3,
+                    "year": 2019,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 52
+                }
+            ]
+        },
+        {
+            "title": "Luke Cage",
+            "type": "series",
+            "premiere_year": 2016,
+            "end_year": 2018,
+            "director": "Cheo Hodari Coker",
+            "short_plot": "A wrongly convicted man with superhuman strength and unbreakable skin becomes a reluctant hero as he fights crime and corruption in the streets of Harlem.",
+            "genre": [
+                "Action",
+                "Crime",
+                "Drama"
+            ],
+            "actors": [
+                "Mike Colter",
+                "Mahershala Ali",
+                "Alfre Woodard",
+                "Simone Missick",
+                "Rosario Dawson"
+            ],
+            "season_count": 2,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2016,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 52
+                },
+                {
+                    "season_number": 2,
+                    "year": 2018,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 52
+                }
+            ]
+        },
+        {
+            "title": "Iron Fist",
+            "type": "series",
+            "premiere_year": 2017,
+            "end_year": 2018,
+            "director": "Scott Buck",
+            "short_plot": "Danny Rand returns to New York City after being missing for 15 years, reclaiming his family's company while using his mystical martial arts power to fight the Hand.",
+            "genre": [
+                "Action",
+                "Martial Arts",
+                "Drama"
+            ],
+            "actors": [
+                "Finn Jones",
+                "Jessica Henwick",
+                "David Wenham",
+                "Tom Pelphrey",
+                "Rosario Dawson"
+            ],
+            "season_count": 2,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2017,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 54
+                },
+                {
+                    "season_number": 2,
+                    "year": 2018,
+                    "episode_count": 10,
+                    "avg_episode_duration_minutes": 54
+                }
+            ]
+        },
+        {
+            "title": "The Defenders",
+            "type": "series",
+            "premiere_year": 2017,
+            "end_year": 2017,
+            "director": "Marco Ramirez",
+            "short_plot": "Daredevil, Jessica Jones, Luke Cage, and Iron Fist are drawn together to face the Hand, a powerful ancient organization with a catastrophic plan for New York City.",
+            "genre": [
+                "Action",
+                "Crime",
+                "Drama"
+            ],
+            "actors": [
+                "Charlie Cox",
+                "Krysten Ritter",
+                "Mike Colter",
+                "Finn Jones",
+                "Sigourney Weaver",
+                "Elodie Yung"
+            ],
+            "season_count": 1,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2017,
+                    "episode_count": 8,
+                    "avg_episode_duration_minutes": 52
+                }
+            ]
+        },
+        {
+            "title": "The Punisher",
+            "type": "series",
+            "premiere_year": 2017,
+            "end_year": 2019,
+            "director": "Steve Lightfoot",
+            "short_plot": "Frank Castle, believed to be dead after his war on crime, hunts those responsible for the murder of his family while uncovering a government conspiracy that runs deeper than he imagined.",
+            "genre": [
+                "Action",
+                "Crime",
+                "Thriller"
+            ],
+            "actors": [
+                "Jon Bernthal",
+                "Amber Rose Revah",
+                "Ben Barnes",
+                "Ebon Moss-Bachrach",
+                "Deborah Ann Woll"
+            ],
+            "season_count": 2,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2017,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 54
+                },
+                {
+                    "season_number": 2,
+                    "year": 2019,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 54
+                }
+            ]
+        },
+        {
+            "title": "Runaways",
+            "type": "series",
+            "premiere_year": 2017,
+            "end_year": 2019,
+            "director": "Josh Schwartz, Stephanie Savage",
+            "short_plot": "A group of teenagers discover that their parents are secretly a villainous crime organization called the Pride and must go on the run with their newly awakened powers.",
+            "genre": [
+                "Sci-Fi",
+                "Adventure",
+                "Drama"
+            ],
+            "actors": [
+                "Rhenzy Feliz",
+                "Lyrica Okano",
+                "Virginia Gardner",
+                "Ariela Barer",
+                "Gregg Sulkin",
+                "Allegra Acosta"
+            ],
+            "season_count": 3,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2017,
+                    "episode_count": 10,
+                    "avg_episode_duration_minutes": 44
+                },
+                {
+                    "season_number": 2,
+                    "year": 2018,
+                    "episode_count": 13,
+                    "avg_episode_duration_minutes": 44
+                },
+                {
+                    "season_number": 3,
+                    "year": 2019,
+                    "episode_count": 10,
+                    "avg_episode_duration_minutes": 44
+                }
+            ]
+        },
+        {
+            "title": "Cloak & Dagger",
+            "type": "series",
+            "premiere_year": 2018,
+            "end_year": 2019,
+            "director": "Joe Pokaski",
+            "short_plot": "Two teenagers from very different backgrounds discover they have linked superpowers — darkness and light — and must work together against a corrupt corporation in New Orleans.",
+            "genre": [
+                "Sci-Fi",
+                "Drama",
+                "Romance"
+            ],
+            "actors": [
+                "Olivia Holt",
+                "Aubrey Joseph",
+                "Andrea Roth",
+                "Gloria Reuben"
+            ],
+            "season_count": 2,
+            "seasons": [
+                {
+                    "season_number": 1,
+                    "year": 2018,
+                    "episode_count": 10,
+                    "avg_episode_duration_minutes": 44
+                },
+                {
+                    "season_number": 2,
+                    "year": 2019,
+                    "episode_count": 10,
+                    "avg_episode_duration_minutes": 44
+                }
+            ]
+        },
+        {
+            "title": "The Consultant",
+            "type": "short_film",
+            "premiere_year": 2011,
+            "director": "Leythum",
+            "short_plot": "Agent Coulson and Agent Sitwell discuss a tricky S.H.I.E.L.D. situation involving the Incredible Hulk's nemesis and the World Security Council.",
+            "duration_minutes": 4,
+            "genre": [
+                "Action",
+                "Comedy"
+            ],
+            "actors": [
+                "Clark Gregg",
+                "Maximiliano Hernández"
+            ]
+        },
+        {
+            "title": "A Funny Thing Happened on the Way to Thor's Hammer",
+            "type": "short_film",
+            "premiere_year": 2011,
+            "director": "Leythum",
+            "short_plot": "Agent Coulson stops at a gas station en route to New Mexico and casually thwarts a robbery in the most efficient way possible.",
+            "duration_minutes": 4,
+            "genre": [
+                "Action",
+                "Comedy"
+            ],
+            "actors": [
+                "Clark Gregg"
+            ]
+        },
+        {
+            "title": "Item 47",
+            "type": "short_film",
+            "premiere_year": 2012,
+            "director": "Louis D'Esposito",
+            "short_plot": "A young couple discover a discarded Chitauri weapon after the Battle of New York and use it to rob banks, prompting S.H.I.E.L.D. agents to track them down.",
+            "duration_minutes": 12,
+            "genre": [
+                "Action",
+                "Comedy"
+            ],
+            "actors": [
+                "Lizzy Caplan",
+                "Jesse Bradford",
+                "Clark Gregg",
+                "Maximiliano Hernández"
+            ]
+        },
+        {
+            "title": "Agent Carter (Short Film)",
+            "type": "short_film",
+            "premiere_year": 2013,
+            "director": "Louis D'Esposito",
+            "short_plot": "One year after Steve Rogers' disappearance, Peggy Carter is assigned a desk job but takes matters into her own hands to stop a villain the men around her overlooked.",
+            "duration_minutes": 15,
+            "genre": [
+                "Action",
+                "Spy"
+            ],
+            "actors": [
+                "Hayley Atwell",
+                "Dominic Cooper",
+                "Bradley Whitford"
+            ]
+        },
+        {
+            "title": "All Hail the King",
+            "type": "short_film",
+            "premiere_year": 2014,
+            "director": "Drew Pearce",
+            "short_plot": "Trevor Slattery is interviewed in prison by a documentary filmmaker, unaware that a dangerous organization is on its way to free him — and punish him for impersonating their leader.",
+            "duration_minutes": 14,
+            "genre": [
+                "Comedy",
+                "Action"
+            ],
+            "actors": [
+                "Ben Kingsley",
+                "Scoot McNairy",
+                "Sam Rockwell",
+                "Lester Holt"
+            ]
+        },
+        {
+            "title": "Team Thor",
+            "type": "short_film",
+            "premiere_year": 2016,
+            "director": "Taika Waititi",
+            "short_plot": "A mockumentary-style short revealing what Thor was doing during the events of Captain America: Civil War — living as a flatmate in Australia with an ordinary man named Darryl.",
+            "duration_minutes": 11,
+            "genre": [
+                "Comedy"
+            ],
+            "actors": [
+                "Chris Hemsworth",
+                "Daley Pearson"
+            ]
+        },
+        {
+            "title": "Team Thor: Part 2",
+            "type": "short_film",
+            "premiere_year": 2017,
+            "director": "Taika Waititi",
+            "short_plot": "Thor and Darryl continue their flatmate misadventures while Thor struggles with his relevance among the Avengers and Doctor Strange makes a brief appearance.",
+            "duration_minutes": 9,
+            "genre": [
+                "Comedy"
+            ],
+            "actors": [
+                "Chris Hemsworth",
+                "Daley Pearson",
+                "Benedict Cumberbatch"
+            ]
+        },
+        {
+            "title": "Team Darryl",
+            "type": "short_film",
+            "premiere_year": 2018,
+            "director": "Taika Waititi",
+            "short_plot": "After Thor vacates the flat, Darryl gets a new and far more demanding roommate — the Grandmaster — who has arrived on Earth after the fall of Sakaar.",
+            "duration_minutes": 11,
+            "genre": [
+                "Comedy"
+            ],
+            "actors": [
+                "Daley Pearson",
+                "Jeff Goldblum"
+            ]
+        }
+    ]
+}
