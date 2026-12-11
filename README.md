@@ -9,13 +9,25 @@ A JSON dataset of Marvel Cinematic Universe content — movies, Disney+ series, 
 ## Project Structure
 
 ```
-mcu-data/
+mongodb_crud_demo/
 ├── mcu_universe.json       # MCU dataset (75 entries)
-├── upload_to_mongodb.py    # Seed script
+├── upload_to_mongodb.py    # Seed script — loads data into marvel.mcu
 ├── mcu_crud.ipynb          # Jupyter CRUD notebook
 ├── requirements.txt        # Python dependencies
 ├── .env.example            # Connection string template
-└── .env                    # Your credentials (not committed)
+├── .env                    # Your credentials (not committed)
+└── images/                 # Diagrams used in the notebook
+    ├── mongodb.png
+    ├── mcu.png
+    ├── insert_one.png
+    ├── insert_many.png
+    ├── find_one.png
+    ├── find.png
+    ├── aggregate.png
+    ├── update_one.png
+    ├── update_many.png
+    ├── delete_one.png
+    └── delete_many.png
 ```
 
 ---
