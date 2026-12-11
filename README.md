@@ -2,6 +2,8 @@
 
 A JSON dataset of Marvel Cinematic Universe content — movies, Disney+ series, network series, Netflix series, specials, and One-Shot short films — with a Python seed script and Jupyter notebook for MongoDB CRUD demonstrations.
 
+![image](/images/mcu.png)
+
 ---
 
 ## Project Structure
@@ -52,7 +54,7 @@ MONGO_CONNECTION_STRING=mongodb+srv://<username>:<password>@<cluster>.mongodb.ne
 
 ## 3. Seed the database
 
-Run the seed script to load all 75 MCU documents into the **Marvel.mcu** collection:
+Run the seed script to load all 75 MCU documents into the **marvel.mcu** collection:
 
 ```bash
 python upload_to_mongodb.py
@@ -61,7 +63,7 @@ python upload_to_mongodb.py
 Expected output:
 
 ```
-Inserted 75 documents into Marvel.mcu
+Inserted 75 documents into marvel.mcu
 ```
 
 > **Note:** The script drops the collection before inserting, so it is safe to re-run if you want to reset the data to its original state.

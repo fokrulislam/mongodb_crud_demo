@@ -18,10 +18,10 @@ with open(DATA_FILE) as f:
 documents = data["mcu_content"]
 
 client = MongoClient(CONNECTION_STRING)
-collection = client["Marvel"]["mcu"]
+collection = client["marvel"]["mcu"]
 
 collection.drop()
 result = collection.insert_many(documents)
 
-print(f"Inserted {len(result.inserted_ids)} documents into Marvel.mcu")
+print(f"Inserted {len(result.inserted_ids)} documents into marvel.mcu")
 client.close()
